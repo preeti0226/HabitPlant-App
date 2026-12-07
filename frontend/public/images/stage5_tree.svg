@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <radialGradient id="treeGlow" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="trunkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350f"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="canopyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Aura Glow -->
+  <circle cx="50" cy="40" r="35" fill="url(#treeGlow)" />
+
+  <!-- Soil Mound -->
+  <ellipse cx="50" cy="85" rx="36" ry="10" fill="#334155" />
+
+  <!-- Tree Trunk -->
+  <path d="M 44 85 Q 47 60 42 45 Q 50 48 58 45 Q 53 60 56 85 Z" fill="url(#trunkGrad)" />
+  <path d="M 42 55 Q 32 45 28 42" stroke="#78350f" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 58 52 Q 68 44 72 40" stroke="#78350f" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Tree Canopy Clouds -->
+  <circle cx="50" cy="30" r="22" fill="url(#canopyGrad)" filter="drop-shadow(0 4px 8px rgba(0,0,0,0.3))"/>
+  <circle cx="32" cy="36" r="16" fill="url(#canopyGrad)" />
+  <circle cx="68" cy="36" r="16" fill="url(#canopyGrad)" />
+  <circle cx="40" cy="20" r="14" fill="#6ee7b7" opacity="0.8"/>
+  <circle cx="60" cy="22" r="13" fill="#6ee7b7" opacity="0.8"/>
+
+  <!-- Golden Mastery Fruits -->
+  <circle cx="38" cy="32" r="3.5" fill="#fde047" filter="drop-shadow(0 0 4px #fbbf24)"/>
+  <circle cx="62" cy="30" r="3.5" fill="#fde047" filter="drop-shadow(0 0 4px #fbbf24)"/>
+  <circle cx="50" cy="22" r="4" fill="#fbbf24" filter="drop-shadow(0 0 6px #f59e0b)"/>
+  <circle cx="48" cy="40" r="3.5" fill="#fde047" filter="drop-shadow(0 0 4px #fbbf24)"/>
+  <circle cx="28" cy="40" r="3" fill="#fde047" />
+  <circle cx="72" cy="38" r="3" fill="#fde047" />
+</svg>

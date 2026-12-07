@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="wingLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="wingRight" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <!-- Background Circle -->
+  <circle cx="50" cy="50" r="48" fill="#fdf4ff" stroke="#f5d0fe" stroke-width="2"/>
+  <!-- Wings Left -->
+  <path d="M 48 50 C 20 20 8 38 22 56 C 10 68 24 82 48 60 Z" fill="url(#wingLeft)"/>
+  <circle cx="28" cy="44" r="4" fill="#ffffff" opacity="0.6"/>
+  <!-- Wings Right -->
+  <path d="M 52 50 C 80 20 92 38 78 56 C 90 68 76 82 52 60 Z" fill="url(#wingRight)"/>
+  <circle cx="72" cy="44" r="4" fill="#ffffff" opacity="0.6"/>
+  <!-- Antennae -->
+  <path d="M 49 36 Q 44 22 38 24" fill="none" stroke="#7e22ce" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="38" cy="24" r="2.5" fill="#f472b6"/>
+  <path d="M 51 36 Q 56 22 62 24" fill="none" stroke="#7e22ce" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="62" cy="24" r="2.5" fill="#38bdf8"/>
+  <!-- Body -->
+  <ellipse cx="50" cy="54" rx="5" ry="18" fill="#581c87"/>
+  <!-- Cute Face on Body -->
+  <circle cx="48" cy="44" r="1.5" fill="#ffffff"/>
+  <circle cx="52" cy="44" r="1.5" fill="#ffffff"/>
+  <path d="M 48 48 Q 50 51 52 48" fill="none" stroke="#ffffff" stroke-width="1" stroke-linecap="round"/>
+</svg>

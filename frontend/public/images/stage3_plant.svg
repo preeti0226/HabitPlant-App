@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="potGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="lushLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pot -->
+  <polygon points="35,82 65,82 70,60 30,60" fill="url(#potGrad)" />
+  <rect x="28" y="56" width="44" height="6" rx="3" fill="#818cf8" />
+
+  <!-- Main Stem -->
+  <path d="M 50 58 Q 52 40 50 25" stroke="#10b981" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- Multiple Leaves -->
+  <path d="M 50 48 Q 30 40 25 28 Q 42 32 50 44 Z" fill="url(#lushLeaf)" />
+  <path d="M 50 42 Q 70 34 75 22 Q 58 26 50 38 Z" fill="url(#lushLeaf)" />
+  <path d="M 50 32 Q 35 20 30 10 Q 45 15 50 28 Z" fill="url(#lushLeaf)" />
+  <path d="M 50 28 Q 65 16 70 6 Q 55 12 50 24 Z" fill="url(#lushLeaf)" />
+</svg>
